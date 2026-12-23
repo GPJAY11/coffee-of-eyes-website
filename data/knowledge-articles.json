@@ -1,0 +1,271 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "origin",
+      "name": "產地與風土"
+    },
+    {
+      "id": "variety",
+      "name": "咖啡品種"
+    },
+    {
+      "id": "processing",
+      "name": "處理與發酵"
+    },
+    {
+      "id": "roasting",
+      "name": "烘焙與風味"
+    },
+    {
+      "id": "brewing",
+      "name": "沖煮與萃取"
+    },
+    {
+      "id": "life",
+      "name": "咖啡生活"
+    }
+  ],
+  "articles": [
+    {
+      "id": "COE-KB-001",
+      "slug": "origin-terroir",
+      "category": "origin",
+      "category_name": "產地與風土",
+      "title": "產地：一杯咖啡，從土地開始",
+      "summary": "海拔、氣候、土壤與農作方式，如何一步步寫進杯中的風味。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/origin-terroir/",
+      "reading_minutes": 3,
+      "char_count": 1077,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        },
+        {
+          "name": "International Coffee Organization（ICO）",
+          "url": "https://ico.org/"
+        }
+      ],
+      "related": [
+        "COE-KB-002",
+        "COE-KB-003"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-002",
+      "slug": "coffee-varieties",
+      "category": "variety",
+      "category_name": "咖啡品種",
+      "title": "品種：咖啡也有自己的個性",
+      "summary": "藝伎、波旁、鐵比卡……品種決定潛力，環境與處理決定表現。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/coffee-varieties/",
+      "reading_minutes": 2,
+      "char_count": 938,
+      "sources": [
+        {
+          "name": "World Coffee Research 品種目錄",
+          "url": "https://varieties.worldcoffeeresearch.org/"
+        },
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-001",
+        "COE-KB-007"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-003",
+      "slug": "natural-process",
+      "category": "processing",
+      "category_name": "處理與發酵",
+      "title": "日曬處理：讓果實參與風味旅程",
+      "summary": "整顆果實乾燥的日曬法，如何帶來豐厚的甜感與果香。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/natural-process/",
+      "reading_minutes": 2,
+      "char_count": 850,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        },
+        {
+          "name": "International Coffee Organization（ICO）",
+          "url": "https://ico.org/"
+        }
+      ],
+      "related": [
+        "COE-KB-004",
+        "COE-KB-005"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-004",
+      "slug": "washed-process",
+      "category": "processing",
+      "category_name": "處理與發酵",
+      "title": "水洗處理：呈現清晰而細緻的風味",
+      "summary": "去除果肉、發酵、水洗——水洗法如何讓產地與品種的個性一覽無遺。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/washed-process/",
+      "reading_minutes": 2,
+      "char_count": 852,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        },
+        {
+          "name": "International Coffee Organization（ICO）",
+          "url": "https://ico.org/"
+        }
+      ],
+      "related": [
+        "COE-KB-003",
+        "COE-KB-005"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-005",
+      "slug": "honey-process",
+      "category": "processing",
+      "category_name": "處理與發酵",
+      "title": "蜜處理：介於日曬與水洗之間的細節",
+      "summary": "保留部分果膠乾燥的蜜處理，如何在甜感與清晰之間取得平衡。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/honey-process/",
+      "reading_minutes": 2,
+      "char_count": 818,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-003",
+        "COE-KB-004"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-006",
+      "slug": "special-fermentation",
+      "category": "processing",
+      "category_name": "處理與發酵",
+      "title": "特殊發酵：風味創新，也需要精準管理",
+      "summary": "厭氧、酵素、長時間發酵——創新背後的科學與紀律。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/special-fermentation/",
+      "reading_minutes": 2,
+      "char_count": 825,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        },
+        {
+          "name": "World Coffee Research 品種目錄",
+          "url": "https://varieties.worldcoffeeresearch.org/"
+        }
+      ],
+      "related": [
+        "COE-KB-003",
+        "COE-KB-005"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-007",
+      "slug": "roast-curve",
+      "category": "roasting",
+      "category_name": "烘焙與風味",
+      "title": "烘焙曲線：不是追求深淺，而是理解豆子",
+      "summary": "升溫率、一爆、發展時間——烘豆師如何用曲線與豆子對話。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/roast-curve/",
+      "reading_minutes": 2,
+      "char_count": 842,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-008",
+        "COE-KB-009"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-008",
+      "slug": "roast-level",
+      "category": "roasting",
+      "category_name": "烘焙與風味",
+      "title": "烘焙深淺：淺焙、中焙、深焙怎麼選？",
+      "summary": "酸質、甜感、苦韻與口感——用味覺偏好選焙度，而不是跟流行。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/roast-level/",
+      "reading_minutes": 2,
+      "char_count": 790,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-007",
+        "COE-KB-010"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-009",
+      "slug": "degassing-freshness",
+      "category": "roasting",
+      "category_name": "烘焙與風味",
+      "title": "養豆與新鮮度：咖啡烘好後，還需要一點時間",
+      "summary": "排氣、養豆、保存——新鮮不是越快喝越好，而是喝在對的時間。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/degassing-freshness/",
+      "reading_minutes": 2,
+      "char_count": 814,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-007",
+        "COE-KB-010"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "COE-KB-010",
+      "slug": "pour-over-parameters",
+      "category": "brewing",
+      "category_name": "沖煮與萃取",
+      "title": "手沖參數：同一包豆子，為什麼每次喝起來不同？",
+      "summary": "水溫、研磨、水粉比、注水——四個變數，決定一杯手沖的成敗。",
+      "url": "https://gpjay11.github.io/coffee-of-eyes-website/coffee-knowledge/pour-over-parameters/",
+      "reading_minutes": 2,
+      "char_count": 807,
+      "sources": [
+        {
+          "name": "Specialty Coffee Association（SCA）",
+          "url": "https://sca.coffee/"
+        }
+      ],
+      "related": [
+        "COE-KB-008",
+        "COE-KB-009"
+      ],
+      "status": "published"
+    }
+  ]
+}
