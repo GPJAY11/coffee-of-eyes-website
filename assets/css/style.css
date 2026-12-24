@@ -19,8 +19,8 @@ footer a{color:#e8c877}@media(max-width:760px){nav{display:none;position:absolut
 .hero-intro img.logo{width:128px;height:128px;object-fit:cover}
 .hero-intro h1{margin:.25em 0}
 .hero-intro p{margin:.45em 0}
-.film-controls{margin-top:18px}
-.film-toggle{background:rgba(20,16,12,.7);color:#f7f1e6;border:1px solid #c9a24b;border-radius:999px;padding:10px 18px;cursor:pointer;font:inherit}
+.film-controls{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.film-toggle,.film-sound{background:rgba(20,16,12,.7);color:#f7f1e6;border:1px solid #c9a24b;border-radius:999px;padding:12px 20px;min-height:48px;cursor:pointer;font:inherit}
 @media(max-width:760px){.home-page nav{position:static;order:3;flex-basis:100%;padding:12px 0 4px}}
 @media(max-width:640px){.hero-film{aspect-ratio:9/16}.hero-intro{padding:42px 16px 50px}.hero-intro img.logo{width:96px;height:96px}.hero-intro h1{font-size:1.8rem}}
 
