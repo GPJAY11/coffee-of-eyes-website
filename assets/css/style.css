@@ -91,3 +91,11 @@ a.stage:active{transform:scale(.99);background:#fff8ea}
 .kb100-related{color:#7a5a1e}
 .kb100-empty{text-align:center;padding:28px 12px;color:#7a5a1e;font-weight:700}
 @media(max-width:640px){.kb100-item summary{padding:14px}.kb100-tag{display:none}.kb100-a{padding:0 14px 14px}}
+
+/* T01 bean cards 2026-12-25 */
+.bean-card{background:#f3ede1;border:1px solid #e7ddc8;border-radius:18px;box-shadow:0 10px 28px rgba(60,45,20,.10)}
+.bean-card h3{font-size:1.7rem;color:#1a1714;margin-top:18px}
+.bean-card .bean-notes{color:#3a342c;font-size:1.02rem}
+.bean-card .price{color:#a8803f;font-size:1.45rem;font-weight:800}
+.bean-card .bean-meta{color:#6b5e4b}
+.bean-canva{margin:0 20px 14px;color:#a8803f;font-weight:700;text-decoration:none}
