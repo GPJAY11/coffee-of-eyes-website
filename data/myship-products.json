@@ -1,0 +1,208 @@
+{
+  "project": "COE-SELLER-001",
+  "store": "愛思咖啡｜7-ELEVEN 賣貨便",
+  "url": "https://myship.7-11.com.tw/general/detail/GM2505298858685",
+  "note": "價格/庫存以賣貨便頁面為準，網站不取得訂單或付款資料，交易付款物流由賣貨便處理。個別商品無專屬連結，使用官方賣場總入口。",
+  "checked": "2026-12-25",
+  "promo": "限時預購免運費＋貨到付款；單次購買10包加贈1包；單筆滿$500送小贈品（賣場說明，期限以賣場為準）",
+  "products": [
+    {
+      "id": "COE-SELLER-001",
+      "name": "濾掛咖啡綜合包，團購價：50 包 NT$2000",
+      "price": 2000,
+      "original_price": 4000,
+      "spec": "團購價：50 包 NT$2000",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-002",
+      "name": "客製化咖啡豆",
+      "price": 1200,
+      "original_price": 1500,
+      "spec": "哥倫比亞 天堂莊園 艷夏花荔 200g 等多款可選",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-003",
+      "name": "【愛思咖啡｜夏日新品登場】浸泡式咖啡",
+      "price": 500,
+      "original_price": 800,
+      "spec": "500元12包／1000元25包／2000元60包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-004",
+      "name": "2026最新產季咖啡豆【極致限量．風味爆擊】哥倫比亞 天堂莊園「艷夏花荔」雙重厭氧",
+      "price": 1200,
+      "original_price": 1500,
+      "spec": "咖啡豆200g／磨粉200g／16g／濾掛10g",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-005",
+      "name": "【愛思咖啡年度感謝祭】",
+      "price": 100,
+      "original_price": 200,
+      "spec": "100元20g×3包起",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-006",
+      "name": "愛思咖啡限量浸泡式體驗包",
+      "price": 75,
+      "original_price": 85,
+      "spec": "藝伎／耶加雪菲／曼特寧／莫札特",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-007",
+      "name": "衣索比亞 谷吉 斑媞妮卡 日曬處理法G1",
+      "price": 450,
+      "original_price": 550,
+      "spec": "中淺焙-200g",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-008",
+      "name": "養生黑豆濾掛式｜10入裝",
+      "price": 400,
+      "original_price": 500,
+      "spec": "10入裝",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-009",
+      "name": "【限時回饋｜淺焙咖啡豆包】",
+      "price": 450,
+      "original_price": 500,
+      "spec": "中淺焙200g／800g",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-010",
+      "name": "【限時回饋｜蕭邦咖啡豆分享包 免費送】",
+      "price": 60,
+      "original_price": 80,
+      "spec": "咖啡豆16g／濾掛10g",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-011",
+      "name": "彰化名產！青龍牌田豆酥–蠶豆350g",
+      "price": 120,
+      "original_price": 160,
+      "spec": "1包／3包（包運費）",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-012",
+      "name": "愛思咖啡粉絲限定｜川本濾紙日本原裝進口",
+      "price": 80,
+      "original_price": 110,
+      "spec": "1-2人／2-4人 白色款",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-013",
+      "name": "藝伎濾掛（10g/包）",
+      "price": 60,
+      "original_price": 120,
+      "spec": "10g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-014",
+      "name": "愛思咖啡｜試喝包上線了！",
+      "price": 99,
+      "original_price": 200,
+      "spec": "試喝包一批（3包）",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-015",
+      "name": "酒香濾掛（10g/包）",
+      "price": 50,
+      "original_price": 100,
+      "spec": "10g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-016",
+      "name": "巧克力（苦）濾掛（10g/包）",
+      "price": 40,
+      "original_price": 80,
+      "spec": "10g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-017",
+      "name": "藝伎咖啡豆（100g/包）",
+      "price": 600,
+      "original_price": 1200,
+      "spec": "100g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-018",
+      "name": "酒香咖啡豆（100g/包）",
+      "price": 500,
+      "original_price": 1000,
+      "spec": "100g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-019",
+      "name": "巧克力（苦）咖啡豆（100g/包）",
+      "price": 400,
+      "original_price": 800,
+      "spec": "100g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-020",
+      "name": "藝伎咖啡豆（16g/包）",
+      "price": 60,
+      "original_price": 120,
+      "spec": "16g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-021",
+      "name": "酒香咖啡豆（16g/包）",
+      "price": 50,
+      "original_price": 100,
+      "spec": "16g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    },
+    {
+      "id": "COE-SELLER-022",
+      "name": "巧克力（苦）咖啡豆（16g/包）",
+      "price": 40,
+      "original_price": 80,
+      "spec": "16g/包",
+      "stock": "以賣貨便為準",
+      "link": "https://myship.7-11.com.tw/general/detail/GM2505298858685"
+    }
+  ]
+}

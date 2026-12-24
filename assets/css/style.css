@@ -99,3 +99,5 @@ a.stage:active{transform:scale(.99);background:#fff8ea}
 .bean-card .price{color:#a8803f;font-size:1.45rem;font-weight:800}
 .bean-card .bean-meta{color:#6b5e4b}
 .bean-canva{margin:0 20px 14px;color:#a8803f;font-weight:700;text-decoration:none}
+
+.mobile-shop{display:none}@media(max-width:640px){.mobile-shop{display:block;position:fixed;left:16px;right:16px;bottom:16px;z-index:99;background:#b8860b;color:#fff;text-align:center;padding:14px;border-radius:999px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}body{padding-bottom:76px}}
