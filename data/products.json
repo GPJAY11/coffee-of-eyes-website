@@ -4,55 +4,195 @@
     "process": "日曬",
     "weight": "200g",
     "price": 650,
+    "flavor_notes": [
+      "野薑花",
+      "咖啡花",
+      "雞蛋花",
+      "熟檸檬",
+      "蘋果",
+      "野生藍莓",
+      "百香果"
+    ],
+    "description": "花香層層展開，熟檸檬與蘋果帶來明亮酸甜，尾韻有藍莓與百香果的果香。",
+    "image": "assets/images/beans/lucy-geisha.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
     "name": "芭絲特",
     "process": "日曬",
     "weight": "200g",
     "price": 700,
+    "flavor_notes": [
+      "佛手柑",
+      "紅心芭樂",
+      "可可",
+      "奶油",
+      "橙花"
+    ],
+    "description": "佛手柑與橙花清香開場，紅心芭樂的甜潤銜接可可與奶油的圓潤口感。",
+    "image": "assets/images/beans/bastet.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
     "name": "天使藝伎",
     "process": "日曬",
     "weight": "200g",
     "price": 700,
+    "flavor_notes": [
+      "百香果",
+      "葡萄",
+      "檸檬",
+      "菊花"
+    ],
+    "description": "百香果與葡萄果香鮮明，檸檬提亮酸質，菊花留下乾淨柔和的花香尾韻。",
+    "image": "assets/images/beans/angel-geisha.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
     "name": "神燈",
     "process": "水洗",
     "weight": "200g",
     "price": 650,
+    "flavor_notes": [
+      "檸檬",
+      "柳橙",
+      "佛手柑",
+      "丁香"
+    ],
+    "description": "檸檬、柳橙與佛手柑交織出清爽柑橘調，丁香添上一抹溫暖香料感。",
+    "image": "assets/images/beans/magic-lamp.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
     "name": "格林藝伎",
     "process": "水洗",
     "weight": "200g",
     "price": 750,
+    "flavor_notes": [
+      "草莓",
+      "莓果",
+      "柑橘",
+      "花香"
+    ],
+    "description": "草莓與莓果甜香鮮活，柑橘讓口感更明亮，花香使整體細緻優雅。",
+    "image": "assets/images/beans/green-geisha.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
-    "name": "曼特寧／耶加雪菲",
-    "process": "待確認",
+    "name": "芒果莊園",
+    "process": "百香蜜處理",
     "weight": "200g",
-    "price": 500,
+    "price": 700,
+    "flavor_notes": [
+      "紅糖",
+      "柑橘",
+      "百香果"
+    ],
+    "description": "紅糖甜感厚實，柑橘與百香果帶來熱帶果香，酸甜平衡、口感圓潤。",
+    "image": "assets/images/beans/mango-estate.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
   },
   {
-    "name": "莫札特／藝伎",
-    "process": "待確認",
+    "name": "莫札特",
+    "process": "葡萄乾蜜處理",
     "weight": "200g",
     "price": 750,
+    "flavor_notes": [
+      "葡萄酒香",
+      "黑莓",
+      "玫瑰"
+    ],
+    "description": "葡萄酒香濃郁迷人，黑莓果甜與玫瑰花香交錯，層次深邃而優雅。",
+    "image": "assets/images/beans/mozart.jpg.b64",
     "status": "詢問中",
-    "note": "參考售價，上線前待品牌負責人確認"
+    "note": "參考售價，庫存待品牌負責人確認"
+  },
+  {
+    "name": "蕭邦－圓舞曲",
+    "process": "葡萄乾蜜處理",
+    "weight": "200g",
+    "price": 750,
+    "flavor_notes": [
+      "蘭姆酒",
+      "草莓酒",
+      "覆盆莓",
+      "黑莓",
+      "百香果"
+    ],
+    "description": "蘭姆酒與草莓酒香交織，覆盆莓、黑莓與百香果讓果香如圓舞曲般流動。",
+    "image": "assets/images/beans/chopin-waltz.jpg.b64",
+    "status": "詢問中",
+    "note": "參考售價，庫存待品牌負責人確認"
+  },
+  {
+    "name": "谷吉．樂蒂村",
+    "process": "厭氧日曬",
+    "weight": "200g",
+    "price": 750,
+    "flavor_notes": [
+      "葡萄",
+      "柑橘",
+      "莓果",
+      "百香果"
+    ],
+    "description": "葡萄與莓果甜香飽滿，柑橘與百香果提亮整體，果香濃郁且活潑。",
+    "image": "assets/images/beans/guji-ledivillage.jpg.b64",
+    "status": "詢問中",
+    "note": "參考售價，庫存待品牌負責人確認"
+  },
+  {
+    "name": "花貝果娜",
+    "process": "厭氧日曬",
+    "weight": "200g",
+    "price": 600,
+    "flavor_notes": [
+      "百香果",
+      "萬壽菊",
+      "水果酒香",
+      "葡萄",
+      "甜梨"
+    ],
+    "description": "百香果與葡萄果香奔放，萬壽菊與水果酒香增添層次，甜梨收尾柔和。",
+    "image": "assets/images/beans/huabeiguona.jpg.b64",
+    "status": "詢問中",
+    "note": "參考售價，庫存待品牌負責人確認"
+  },
+  {
+    "name": "野玫瑰",
+    "process": "厭氧日曬",
+    "weight": "200g",
+    "price": 1000,
+    "flavor_notes": [
+      "橙花",
+      "玫瑰",
+      "莓果",
+      "紅蘋果"
+    ],
+    "description": "橙花與玫瑰香氣高雅，莓果與紅蘋果帶來甜潤果感，香氣細膩持久。",
+    "image": "assets/images/beans/wild-rose.jpg.b64",
+    "status": "詢問中",
+    "note": "參考售價，庫存待品牌負責人確認"
+  },
+  {
+    "name": "艷夏花荔",
+    "process": "雙重厭氧",
+    "weight": "200g",
+    "price": 1500,
+    "flavor_notes": [
+      "水蜜桃",
+      "荔枝",
+      "莓果",
+      "花香"
+    ],
+    "description": "水蜜桃與荔枝的甜香鮮明，莓果與花香層層堆疊，是夏日花果調的代表。",
+    "image": "assets/images/beans/summer-lychee.jpg.b64",
+    "status": "詢問中",
+    "note": "參考售價，庫存待品牌負責人確認"
   }
 ]

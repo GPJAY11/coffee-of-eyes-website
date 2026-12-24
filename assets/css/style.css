@@ -63,3 +63,6 @@ a.stage:active{transform:scale(.99);background:#fff8ea}
 .xmas-cta{margin-top:22px}
 @media(max-width:640px){.xmas-hero{padding:52px 16px 56px}.xmas-hero h2{font-size:1.9rem}.xmas-cta .btn{display:block;text-align:center;margin:10px auto;max-width:340px}}
 @media(prefers-reduced-motion:reduce){.xmas-snow{display:none}}
+
+/* Bean marketing cards (2026-12-24) */
+.bean-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.bean-card{overflow:hidden;padding:0 0 20px;display:flex;flex-direction:column}.bean-card h3,.bean-card p{margin-left:20px;margin-right:20px}.bean-card .btn{align-self:flex-start;margin-left:20px;margin-top:auto}.bean-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#14100c}.bean-meta{color:#7a5a1e;font-weight:700}.bean-notes{line-height:1.7}.bean-desc{line-height:1.75;color:#4a3a2a}@media(max-width:560px){.bean-grid{grid-template-columns:1fr}}
