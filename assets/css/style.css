@@ -40,3 +40,11 @@ a.stage .more{display:inline-block;margin-top:14px;background:#14100c;color:#e8c
 a.stage:active{transform:scale(.99);background:#fff8ea}
 @media(max-width:640px){.stages{grid-template-columns:1fr}a.stage{padding:22px}a.stage .more{display:block;text-align:center;font-size:1.05rem;padding:13px 18px}}
 
+
+/* Rich homepage sections 2026-12-24 */
+.rich .eyebrow{letter-spacing:.18em;color:#a67c2e;font-weight:700}
+.rich .lead{font-size:1.12rem;line-height:1.9}
+.rich.alt{background:#fff8ea;border-radius:20px}
+.btn.ghost.dark{color:#7a5a1e;border-color:#a67c2e}
+.line-sec{text-align:center}
+@media(max-width:640px){.rich .grid{grid-template-columns:1fr}.rich .btn{display:block;text-align:center}}
