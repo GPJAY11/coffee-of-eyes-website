@@ -83,6 +83,7 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
 
 <section aria-labelledby="boardTitle">
 <h2 id="boardTitle">🏆 本週排行榜 TOP 10</h2>
+<p style="margin:.2rem 0 .8rem;color:#f7e7c3">⚡ 即時排行榜：玩完一局、輸入暱稱上傳成績後，這裡與遊戲首頁跑馬燈會自動更新（每 30 秒）。成績為暱稱會員前端上傳、未經伺服器驗證，週結算以人工審核為準。</p>
 <div id="board"><div class="empty"><div class="big">王座虛位以待</div><p>本週尚無上榜紀錄，第一位遊戲王就是你。玩一局，留下你的暱稱與分數。</p></div></div>
 <div class="updated" id="updatedAt"></div>
 </section>
@@ -141,6 +142,7 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
 </section>
 </main>
 <footer>愛思咖啡 COFFEE OF EYES｜尋你所愛，愛你所思<br>本站使用匿名流量統計改善體驗，不公開瀏覽數、不蒐集精確位置。</footer>
+<script src="live.js?v=20261229live"></script>
 <script>
 (function(){
   // 倒數：距本週日 23:59:59（台灣時間 UTC+8）
@@ -180,7 +182,19 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
       document.getElementById('hall').innerHTML='<table><thead><tr><th>週次</th><th>主打遊戲</th><th>遊戲王</th><th class="score">分數</th></tr></thead><tbody>'+hrows+'</tbody></table>';
     }
   }
-  fetch('leaderboard.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(render).catch(function(){render({})});
+  function loadLive(){
+    if(!window.CoeGameKingLive)return;
+    CoeGameKingLive.fetchTop10().then(function(d){
+      if(d.top10&&d.top10.length){
+        render({top10:d.top10,hallOfFame:(boardData&&boardData.hallOfFame)||[]});
+        document.getElementById('updatedAt').textContent='⚡ 即時更新：'+d.updatedAt.toLocaleTimeString('zh-TW',{hour12:false})+'（每 30 秒自動更新）';
+      }else if(!boardData||!boardData.top10||!boardData.top10.length){
+        document.getElementById('updatedAt').textContent='⚡ 即時排行榜已連線，本週尚無成績，第一位遊戲王就是你。';
+      }
+    }).catch(function(){});
+  }
+  fetch('leaderboard.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){render(d);loadLive();}).catch(function(){render({});loadLive();});
+  setInterval(loadLive,30000);
 
   document.getElementById('queryBtn').addEventListener('click',function(){
     var name=document.getElementById('nickname').value.trim();
