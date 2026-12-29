@@ -11,7 +11,7 @@
     var by={};
     (rows||[]).filter(isJump).forEach(function(r){
       var name=(r.members&&r.members.nickname)||'未命名會員';
-      var k=r.member_id||name;
+      var k=name; /* 以登入名字合併同一人多筆會員紀錄 */
       if(!by[k])by[k]={nickname:name,score:0,date:'',games:0};
       by[k].games++;
       if((r.score||0)>by[k].score){by[k].score=r.score||0;by[k].date=(r.created_at||'').slice(0,10);}

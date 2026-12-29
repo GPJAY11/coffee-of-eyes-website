@@ -190,14 +190,14 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
     CoeGameKingLive.fetchTop10().then(function(d){
       if(d.top10&&d.top10.length){
         render({top10:d.top10,hallOfFame:(boardData&&boardData.hallOfFame)||[]});
-        document.getElementById('updatedAt').textContent='⚡ 即時更新：'+d.updatedAt.toLocaleTimeString('zh-TW',{hour12:false})+'（每 30 秒自動更新）';
+        document.getElementById('updatedAt').textContent='⚡ 即時更新：'+d.updatedAt.toLocaleTimeString('zh-TW',{hour12:false})+'（每 10 秒自動更新，回頁立刻刷新）';
       }else if(!boardData||!boardData.top10||!boardData.top10.length){
         document.getElementById('updatedAt').textContent='⚡ 即時排行榜已連線，本週尚無成績，第一位遊戲王就是你。';
       }
     }).catch(function(){});
   }
   fetch('leaderboard.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){render(d);loadLive();}).catch(function(){render({});loadLive();});
-  setInterval(loadLive,30000);
+  setInterval(loadLive,10000);document.addEventListener('visibilitychange',function(){if(!document.hidden)loadLive();});window.addEventListener('focus',loadLive);window.addEventListener('pageshow',loadLive);
 
   var loginInput=document.getElementById('loginName'),loginState=document.getElementById('loginState'),challenge=document.getElementById('challengeBtn');
   function applyName(n){if(n){loginInput.value=n;document.getElementById('nickname').value=n;loginState.textContent='✅ 已登入：'+n+'，點立即挑戰開始！';challenge.href='https://gpjay11.github.io/coffee-jump/?nickname='+encodeURIComponent(n);}else{loginState.textContent='尚未登入，請先輸入名字。';}}
