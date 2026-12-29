@@ -17,7 +17,7 @@
       if((r.score||0)>by[k].score){by[k].score=r.score||0;by[k].date=(r.created_at||'').slice(0,10);}
     });
     return Object.keys(by).map(function(k){return by[k];})
-      .sort(function(a,b){return b.score-a.score||b.games-a.games;}).slice(0,10);
+      .sort(function(a,b){return b.score-a.score||String(a.date||'').localeCompare(String(b.date||''))||b.games-a.games;}).slice(0,10);
   }
   window.CoeGameKingLive={
     fetchTop10:function(){

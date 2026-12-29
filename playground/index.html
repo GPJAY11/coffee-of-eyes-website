@@ -206,7 +206,8 @@ body{background:radial-gradient(900px 420px at 85% -60px,rgba(212,175,55,.28),tr
 @keyframes coeGkScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.coe-gk-track{animation:none;transform:none}}
 </style>
-<div class="coe-gk-marquee" aria-label="遊戲王挑戰賽本週排行榜前三名"><a href="../game-king/"><span class="coe-gk-track" id="coeGkTrack"><span>👑 愛思咖啡遊戲王挑戰賽｜本週主打：咖啡豆節奏跳躍｜即時排行榜 TOP 3 載入中…點我看排行榜 →</span><span aria-hidden="true">👑 愛思咖啡遊戲王挑戰賽｜本週主打：咖啡豆節奏跳躍｜即時排行榜 TOP 3 載入中…點我看排行榜 →</span></span></a></div>
+<div class="coe-gk-marquee" aria-label="遊戲王挑戰賽本週排行榜前三名"><a href="../game-king/"><span class="coe-gk-track" id="coeGkTrack"><span>👑 愛思咖啡遊戲王挑戰賽｜本週主打：咖啡豆節奏跳躍｜即時排行榜 TOP 3 載入中…點我看排行榜 →</span><span aria-hidden="true">👑 愛思咖啡遊戲王挑戰賽｜本週主打：咖啡豆節奏跳躍｜即時排行榜 TOP 3 載入中…點我看排行榜 →</span></span></a></div><div style="background:#171008;color:#ffe9bd;padding:.55rem 1rem;text-align:center;font-weight:700">👤 先登入名字再玩：<input id="coeLoginName" maxlength="12" placeholder="輸入暱稱" style="padding:.45rem .7rem;border-radius:999px;border:1px solid #d4af37;background:#fff7e6;color:#2b1a12;max-width:150px"> <button id="coeLoginBtn" type="button" style="padding:.45rem 1rem;border:0;border-radius:999px;background:#d4af37;color:#2b1a12;font-weight:900;cursor:pointer">登入</button> <span id="coeLoginState"></span></div>
+<script>(function(){var i=document.getElementById('coeLoginName'),s=document.getElementById('coeLoginState');function show(n){if(n){i.value=n;s.textContent='✅ '+n;} }show(localStorage.getItem('coe_nickname')||'');document.getElementById('coeLoginBtn').addEventListener('click',function(){var n=i.value.trim();if(n.length<2){s.textContent='請輸入2–12字';i.focus();return;}localStorage.setItem('coe_nickname',n);show(n);});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="coffee-jump"]');if(!a)return;var n=localStorage.getItem('coe_nickname')||i.value.trim();if(n.length<2){e.preventDefault();s.textContent='請先登入名字再玩！';i.focus();window.scrollTo({top:0,behavior:'smooth'});}else{localStorage.setItem('coe_nickname',n);a.href='https://gpjay11.github.io/coffee-jump/?nickname='+encodeURIComponent(n);}});})();</script>
 <script src="../game-king/live.js?v=20261229live"></script>
 <script>
 (function(){
@@ -214,7 +215,7 @@ body{background:radial-gradient(900px 420px at 85% -60px,rgba(212,175,55,.28),tr
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function show(top){
     var el=document.getElementById('coeGkTrack'); if(!el)return;
-    var names=(top||[]).slice(0,3).map(function(r,i){return medals[i]+' '+esc(r.nickname)+' '+esc(r.score)+'分'}).join('　');
+    var sorted=(top||[]).slice().sort(function(a,b){return (b.score||0)-(a.score||0)});var names=[0,1,2].map(function(i){var r=sorted[i];return medals[i]+' 第'+(i+1)+'名 '+(r?esc(r.nickname)+' '+esc(r.score)+'分':'虛位以待')}).join('　');
     var text='👑 愛思咖啡遊戲王挑戰賽｜本週主打：咖啡豆節奏跳躍｜即時 TOP 3：'+(names||'虛位以待，第一位遊戲王就是你！')+'｜週日 23:59 結算，點我看排行榜 →';
     el.innerHTML='<span>'+text+'</span><span aria-hidden="true">'+text+'</span>';
   }

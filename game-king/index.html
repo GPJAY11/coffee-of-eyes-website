@@ -75,9 +75,10 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
 <div class="main-game">
 <div class="label">本週主打</div>
 <h2>🎵 咖啡豆節奏跳躍</h2>
-<p>金色咖啡豆單鍵跳躍，閃開障礙、踩準節奏。不用下載、不用登入，輸入暱稱，手機點開就玩。</p>
+<p>金色咖啡豆單鍵跳躍，閃開障礙、踩準節奏。先登入名字，手機點開就玩，成績自動上排行榜。</p>
 <p class="countdown">本週結算倒數：<b id="countdown">計算中…</b><br><small>每週一 00:00 開賽，週日 23:59 結算（台灣時間）</small></p>
-<a class="btn" href="https://gpjay11.github.io/coffee-jump/">▶ 立即挑戰</a>
+<div style="margin:.8rem auto;max-width:420px"><label for="loginName" style="font-weight:800;color:#ffe9bd">👤 先登入你的名字再玩</label><div class="query" style="margin-top:.4rem"><input id="loginName" type="text" maxlength="12" placeholder="輸入暱稱（2–12字）" autocomplete="nickname"><button id="loginBtn" type="button">登入</button></div><div id="loginState" role="status" style="margin-top:.4rem;color:#f7e7c3"></div></div>
+<a class="btn" id="challengeBtn" href="https://gpjay11.github.io/coffee-jump/">▶ 立即挑戰</a>
 </div>
 </div>
 
@@ -165,12 +166,14 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
   function render(data){
     boardData=data||{};
     var top=Array.isArray(boardData.top10)?boardData.top10:[];
-    if(top.length){
-      var rows=top.slice(0,10).map(function(r,i){
-        return '<tr><td class="rank">'+(medals[i]||'')+' 第 '+(i+1)+' 名</td><td>'+esc(r.nickname)+'</td><td class="score">'+esc(r.score)+' 分</td><td>'+esc(r.date||'')+'</td></tr>';
-      }).join('');
-      document.getElementById('board').innerHTML='<table><thead><tr><th>名次</th><th>暱稱</th><th class="score">分數</th><th>達成日期</th></tr></thead><tbody>'+rows+'</tbody></table>';
+    var sorted=top.slice().sort(function(a,b){return (b.score||0)-(a.score||0)||String(a.date||'').localeCompare(String(b.date||''))});
+    boardData.top10=sorted;
+    var rows='';
+    for(var i=0;i<10;i++){var r=sorted[i];
+      rows+=r?'<tr><td class="rank">'+(medals[i]||'🏅')+' 第 '+(i+1)+' 名</td><td>'+esc(r.nickname)+'</td><td class="score">'+esc(r.score)+' 分</td><td>'+esc(r.date||'')+'</td></tr>'
+              :'<tr style="opacity:.55"><td class="rank">'+(medals[i]||'🏅')+' 第 '+(i+1)+' 名</td><td>虛位以待</td><td class="score">—</td><td></td></tr>';
     }
+    document.getElementById('board').innerHTML='<table><thead><tr><th>名次</th><th>暱稱</th><th class="score">分數</th><th>達成日期</th></tr></thead><tbody>'+rows+'</tbody></table>';
     if(boardData.updatedAt){
       document.getElementById('updatedAt').textContent='排行榜更新時間：'+boardData.updatedAt;
     }
@@ -196,6 +199,11 @@ footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92r
   fetch('leaderboard.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){render(d);loadLive();}).catch(function(){render({});loadLive();});
   setInterval(loadLive,30000);
 
+  var loginInput=document.getElementById('loginName'),loginState=document.getElementById('loginState'),challenge=document.getElementById('challengeBtn');
+  function applyName(n){if(n){loginInput.value=n;document.getElementById('nickname').value=n;loginState.textContent='✅ 已登入：'+n+'，點立即挑戰開始！';challenge.href='https://gpjay11.github.io/coffee-jump/?nickname='+encodeURIComponent(n);}else{loginState.textContent='尚未登入，請先輸入名字。';}}
+  applyName(localStorage.getItem('coe_nickname')||'');
+  document.getElementById('loginBtn').addEventListener('click',function(){var n=loginInput.value.trim();if(n.length<2){loginState.textContent='名字請輸入2–12字。';loginInput.focus();return;}localStorage.setItem('coe_nickname',n);applyName(n);});
+  challenge.addEventListener('click',function(e){var n=(localStorage.getItem('coe_nickname')||loginInput.value.trim());if(n.length<2){e.preventDefault();loginState.textContent='請先登入名字再玩！';loginInput.focus();}else{localStorage.setItem('coe_nickname',n);challenge.href='https://gpjay11.github.io/coffee-jump/?nickname='+encodeURIComponent(n);}});
   document.getElementById('queryBtn').addEventListener('click',function(){
     var name=document.getElementById('nickname').value.trim();
     var out=document.getElementById('queryResult');
