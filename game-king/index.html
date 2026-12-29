@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>愛思咖啡遊戲王挑戰賽｜每週排行榜｜愛思咖啡 COFFEE OF EYES</title>
+<meta name="description" content="愛思咖啡遊戲王挑戰賽：每週一款主打遊戲，每週一位遊戲王。本週主打咖啡豆節奏跳躍，不用下載、不用登入，手機點開就玩，挑戰本週 TOP 10。尋你所愛，愛你所思。">
+<link rel="canonical" href="https://gpjay11.github.io/coffee-of-eyes-website/game-king/">
+<meta property="og:title" content="愛思咖啡遊戲王挑戰賽｜愛思咖啡 COFFEE OF EYES">
+<meta property="og:description" content="每週一款主打遊戲，每週一位遊戲王。本週主打咖啡豆節奏跳躍，挑戰 TOP 10，冠軍送濾掛體驗包＋集點 5 點。">
+<meta property="og:image" content="https://gpjay11.github.io/coffee-of-eyes-website/assets/logo/logo.jpg">
+<meta property="og:url" content="https://gpjay11.github.io/coffee-of-eyes-website/game-king/">
+<link rel="icon" href="../assets/logo/logo.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:radial-gradient(900px 420px at 85% -60px,rgba(212,175,55,.28),transparent 60%),linear-gradient(180deg,#0d0a07,#171008 340px,#20150c);color:#fff7e6;line-height:1.7}
+a{color:#f4d98a}
+header{display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;max-width:980px;margin:0 auto}
+header img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #d4af37}
+header strong{letter-spacing:.08em}
+header nav{margin-left:auto;display:flex;gap:1rem;flex-wrap:wrap;font-size:.95rem}
+header nav a{color:#ffe9bd;text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:0 1rem 3rem}
+.hero{text-align:center;padding:1.6rem 1rem 1.2rem;border:1px solid rgba(232,197,106,.65);border-radius:22px;background:linear-gradient(180deg,rgba(43,26,18,.92),rgba(23,16,8,.92));box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.hero .crown{font-size:3rem;line-height:1}
+h1{margin:.4rem 0 .2rem;font-size:clamp(1.7rem,6vw,2.7rem);letter-spacing:.06em;color:#ffe9bd}
+.slogan{color:#e8c56a;margin:.1rem 0 1rem}
+.main-game{max-width:560px;margin:0 auto;background:rgba(255,247,230,.06);border:1px solid rgba(232,197,106,.45);border-radius:16px;padding:1rem}
+.main-game .label{color:#e8b64c;font-weight:700;letter-spacing:.15em;font-size:.85rem}
+.main-game h2{margin:.2rem 0;font-size:clamp(1.4rem,5vw,2rem)}
+.countdown{margin:.8rem 0;font-size:1.05rem}
+.countdown b{color:#f4d98a;font-variant-numeric:tabular-nums}
+.btn{display:inline-block;background:linear-gradient(180deg,#f4d98a,#d4af37);color:#2b1a12;font-weight:900;text-decoration:none;padding:.75rem 1.6rem;border-radius:999px;font-size:1.1rem;box-shadow:0 8px 22px rgba(212,175,55,.35)}
+.btn:active{transform:scale(.98)}
+section{margin-top:1.6rem;background:rgba(255,247,230,.05);border:1px solid rgba(232,197,106,.35);border-radius:18px;padding:1.1rem 1.2rem}
+section h2{margin:.1rem 0 .8rem;color:#ffe9bd;font-size:1.35rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:.55rem .4rem;border-bottom:1px solid rgba(232,197,106,.22);text-align:left}
+th{color:#e8c56a;font-size:.9rem;letter-spacing:.08em}
+td.rank{font-weight:900;width:4.2em}
+td.score{text-align:right;font-weight:700}
+th.score{text-align:right}
+.empty{text-align:center;padding:1.4rem .6rem;color:#f7e7c3}
+.empty .big{font-size:1.25rem;font-weight:900;color:#ffe9bd}
+.updated{color:#cbb27a;font-size:.88rem;text-align:right;margin-top:.5rem}
+.query{display:flex;gap:.6rem;flex-wrap:wrap}
+.query input{flex:1;min-width:180px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(232,197,106,.5);background:#171008;color:#fff7e6;font-size:1rem}
+.query button{padding:.7rem 1.3rem;border:0;border-radius:12px;background:#d4af37;color:#2b1a12;font-weight:900;font-size:1rem;cursor:pointer}
+#queryResult{margin-top:.7rem;min-height:1.6em}
+.rewards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem}
+.reward{background:rgba(23,16,8,.65);border:1px solid rgba(232,197,106,.35);border-radius:14px;padding:.9rem}
+.reward h3{margin:.1rem 0 .3rem;color:#f4d98a}
+.reward p{margin:0}
+ul.rules{margin:.3rem 0;padding-left:1.3rem}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem}
+.links a{display:block;text-decoration:none;background:rgba(23,16,8,.65);border:1px solid rgba(232,197,106,.4);border-radius:14px;padding:1rem;color:#fff7e6}
+.links a b{color:#ffe9bd;display:block;font-size:1.05rem;margin-bottom:.2rem}
+footer{text-align:center;color:#cbb27a;padding:1.6rem 1rem 2.4rem;font-size:.92rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<img src="../assets/logo/logo.jpg" alt="愛思咖啡官方 Logo">
+<strong>愛思咖啡</strong>
+<nav>
+<a href="../">首頁</a><a href="../playground/">遊樂場</a><a href="../fortune/">占卜社</a><a href="../shop/">選豆</a><a href="../line/">LINE</a>
+</nav>
+</header>
+<main>
+<div class="hero">
+<div class="crown" aria-hidden="true">👑</div>
+<h1>愛思咖啡遊戲王挑戰賽</h1>
+<p class="slogan">每週一款主打遊戲，每週一位遊戲王。尋你所愛，愛你所思。</p>
+<div class="main-game">
+<div class="label">本週主打</div>
+<h2>🎵 咖啡豆節奏跳躍</h2>
+<p>金色咖啡豆單鍵跳躍，閃開障礙、踩準節奏。不用下載、不用登入，輸入暱稱，手機點開就玩。</p>
+<p class="countdown">本週結算倒數：<b id="countdown">計算中…</b><br><small>每週一 00:00 開賽，週日 23:59 結算（台灣時間）</small></p>
+<a class="btn" href="https://gpjay11.github.io/coffee-jump/">▶ 立即挑戰</a>
+</div>
+</div>
+
+<section aria-labelledby="boardTitle">
+<h2 id="boardTitle">🏆 本週排行榜 TOP 10</h2>
+<div id="board"><div class="empty"><div class="big">王座虛位以待</div><p>本週尚無上榜紀錄，第一位遊戲王就是你。玩一局，留下你的暱稱與分數。</p></div></div>
+<div class="updated" id="updatedAt"></div>
+</section>
+
+<section aria-labelledby="queryTitle">
+<h2 id="queryTitle">🔍 查我的名次</h2>
+<div class="query">
+<input id="nickname" type="text" maxlength="12" placeholder="輸入你的遊戲暱稱" aria-label="遊戲暱稱">
+<button id="queryBtn" type="button">查詢</button>
+</div>
+<div id="queryResult" role="status"></div>
+</section>
+
+<section aria-labelledby="rewardTitle">
+<h2 id="rewardTitle">🎁 本週獎勵</h2>
+<div class="rewards">
+<div class="reward"><h3>🥇 週冠軍・遊戲王</h3><p>名人堂登錄＋濾掛體驗包 1 包＋集點 5 點</p></div>
+<div class="reward"><h3>🥈 週亞軍</h3><p>集點 3 點</p></div>
+<div class="reward"><h3>🥉 週季軍</h3><p>集點 2 點</p></div>
+<div class="reward"><h3>🏅 TOP 4–10</h3><p>集點 1 點</p></div>
+<div class="reward"><h3>👑 月王</h3><p>每月統計週賽名次，月王另有專屬獎勵與名人堂專區</p></div>
+</div>
+<p>集點 10 點可換濾掛體驗包 1 包。得獎後請透過 LINE 私訊老闆，核對暱稱與成績畫面領獎；公布後 14 天內領取。</p>
+</section>
+
+<section aria-labelledby="hallTitle">
+<h2 id="hallTitle">🌟 歷屆遊戲王名人堂</h2>
+<div id="hall"><div class="empty"><div class="big">名人堂等第一位遊戲王</div><p>每週結算後，冠軍暱稱、分數與主打遊戲會紀錄在這裡，永久留名。</p></div></div>
+</section>
+
+<section aria-labelledby="nextTitle">
+<h2 id="nextTitle">📅 下週預告</h2>
+<p>下週主打：<b>咖啡方塊大挑戰</b>。先去遊樂場練手感，下週一換你稱霸方塊。</p>
+</section>
+
+<section aria-labelledby="rulesTitle">
+<h2 id="rulesTitle">📜 活動辦法</h2>
+<ul class="rules">
+<li>每週一款主打遊戲，週一 00:00 開賽、週日 23:59 結算（台灣時間），下週一公布遊戲王。</li>
+<li>不限挑戰次數，同一暱稱取個人最高分計入排行榜；同分時先達成者排名在前。</li>
+<li>暱稱請用 2–12 字，不要冒用他人或使用不雅字眼；參賽即同意公開暱稱與分數於排行榜。</li>
+<li>異常成績主辦方得審核取消，必要時請玩家提供遊戲畫面核對。</li>
+<li>獎勵以咖啡產品與集點為主，不折現；買咖啡不影響名次，分數只看實力。</li>
+<li>排行榜只公開暱稱與分數，不蒐集精確位置。</li>
+</ul>
+</section>
+
+<section aria-labelledby="moreTitle">
+<h2 id="moreTitle">☕ 玩完之後</h2>
+<div class="links">
+<a href="../line/"><b>💬 LINE 加入愛思</b>開賽與公布通知、領獎核對都在這裡</a>
+<a href="../fortune/"><b>🔮 愛思占卜社</b>每日抽一支籤，看看今天適合哪支豆</a>
+<a href="../shop/"><b>🛒 選豆去</b>價格與庫存以賣貨便為準</a>
+<a href="../playground/"><b>🎮 咖啡遊樂場</b>全部遊戲入口，手機就能玩</a>
+</div>
+</section>
+</main>
+<footer>愛思咖啡 COFFEE OF EYES｜尋你所愛，愛你所思<br>本站使用匿名流量統計改善體驗，不公開瀏覽數、不蒐集精確位置。</footer>
+<script>
+(function(){
+  // 倒數：距本週日 23:59:59（台灣時間 UTC+8）
+  var el=document.getElementById('countdown');
+  function tick(){
+    var now=new Date();
+    var tw=new Date(now.getTime()+(8*60+now.getTimezoneOffset())*60000);
+    var end=new Date(tw); end.setHours(23,59,59,999);
+    var add=(7-tw.getDay())%7; end.setDate(end.getDate()+add);
+    var ms=end-tw;
+    if(ms<0)ms=0;
+    var d=Math.floor(ms/86400000),h=Math.floor(ms%86400000/3600000),m=Math.floor(ms%3600000/60000),s=Math.floor(ms%60000/1000);
+    el.textContent=(d>0?d+' 天 ':'')+h+' 小時 '+m+' 分 '+s+' 秒';
+  }
+  tick(); setInterval(tick,1000);
+
+  var medals=['🥇','🥈','🥉'];
+  var boardData=null;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function render(data){
+    boardData=data||{};
+    var top=Array.isArray(boardData.top10)?boardData.top10:[];
+    if(top.length){
+      var rows=top.slice(0,10).map(function(r,i){
+        return '<tr><td class="rank">'+(medals[i]||'')+' 第 '+(i+1)+' 名</td><td>'+esc(r.nickname)+'</td><td class="score">'+esc(r.score)+' 分</td><td>'+esc(r.date||'')+'</td></tr>';
+      }).join('');
+      document.getElementById('board').innerHTML='<table><thead><tr><th>名次</th><th>暱稱</th><th class="score">分數</th><th>達成日期</th></tr></thead><tbody>'+rows+'</tbody></table>';
+    }
+    if(boardData.updatedAt){
+      document.getElementById('updatedAt').textContent='排行榜更新時間：'+boardData.updatedAt;
+    }
+    var hall=Array.isArray(boardData.hallOfFame)?boardData.hallOfFame:[];
+    if(hall.length){
+      var hrows=hall.map(function(r){
+        return '<tr><td>'+esc(r.week||'')+'</td><td>'+esc(r.game||'')+'</td><td>👑 '+esc(r.nickname)+'</td><td class="score">'+esc(r.score)+' 分</td></tr>';
+      }).join('');
+      document.getElementById('hall').innerHTML='<table><thead><tr><th>週次</th><th>主打遊戲</th><th>遊戲王</th><th class="score">分數</th></tr></thead><tbody>'+hrows+'</tbody></table>';
+    }
+  }
+  fetch('leaderboard.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(render).catch(function(){render({})});
+
+  document.getElementById('queryBtn').addEventListener('click',function(){
+    var name=document.getElementById('nickname').value.trim();
+    var out=document.getElementById('queryResult');
+    if(!name){out.textContent='先輸入你的遊戲暱稱。';return;}
+    var top=(boardData&&Array.isArray(boardData.top10))?boardData.top10:[];
+    for(var i=0;i<top.length;i++){
+      if(String(top[i].nickname)===name){
+        out.innerHTML='🎉「'+esc(name)+'」目前第 '+(i+1)+' 名，最高分 '+esc(top[i].score)+' 分。繼續衝，王座在等你！';
+        return;
+      }
+    }
+    out.innerHTML='「'+esc(name)+'」尚未進入本週 TOP 10，快去挑戰一局上榜！';
+  });
+})();
+</script>
+<script defer src="../assets/js/analytics.js" data-coe-analytics="1"></script>
+</body>
+</html>
